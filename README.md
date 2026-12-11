@@ -144,5 +144,5 @@ Comparing our everyday reality to the seemingly perfect lives displayed online c
 ---
 
 **Project:** Ayez A3eesh  
-**Type:** Film / Mega Project
+**Type:** Film /عايز اعيش
 
