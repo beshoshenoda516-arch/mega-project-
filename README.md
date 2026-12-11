@@ -54,12 +54,6 @@ The film highlights the gap between real life and the idealized images presented
 ### 4. Janna Maged
 - Script Writing and Development.
 
-### 5. Aya Ashraf
-- Contribution to be specified.
-
-### 6. Mohamed Anwar
-- Contribution to be specified.
-
 ---
 
 ## 4. Project Execution & Production Pipeline
